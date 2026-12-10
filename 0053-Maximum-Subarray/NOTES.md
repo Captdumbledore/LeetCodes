@@ -1,0 +1,3 @@
+# Notes
+
+KADANE'S Algorithm
