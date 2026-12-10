@@ -4,13 +4,11 @@ class Solution(object):
         :type prices: List[int]
         :rtype: int
         """
-        minprice = maxprof = prices[0]
+        minprice = float('inf')
+        maxprof = 0
 
         for price in prices:
-            minprice = min(price,minprice)
-            maxprof = max(maxprof,price - minprice)
-            
+                minprice = min(minprice,price)
+                maxprof = max(maxprof,price-minprice)  
 
-        return maxprof       
-
-        
+        return maxprof         
