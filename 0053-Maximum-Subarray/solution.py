@@ -6,7 +6,7 @@ class Solution(object):
         """
         currmax = globalmax = nums[0]
         for i in range(1,len(nums)):
-            currmax = max(currmax,currmax+nums[i])
+            currmax = max(nums[i],currmax+nums[i])
             globalmax = max(globalmax,currmax) 
 
 
