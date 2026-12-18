@@ -4,11 +4,10 @@ class Solution(object):
         :type prices: List[int]
         :rtype: int
         """
-        minprice = float('inf')
-        maxprof = 0
+        minprice = float('-inf')
+        maxprofit = 0
 
-        for price in prices:
-                minprice = min(minprice,price)
-                maxprof = max(maxprof,price-minprice)  
-
-        return maxprof         
+        for i in range(len(prices)):
+            minprice = min(prices[i],minprice)
+            maxprofit = max(maxprofit,abs(minprice-prices[i]))
+        
