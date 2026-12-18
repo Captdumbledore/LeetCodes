@@ -14,7 +14,7 @@ class Solution(object):
 
             maxarea = max(maxarea,length*breadth)
 
-            if length < breadth:
+            if height[l] < height[r]:
                 l += 1
             else:
                 r -= 1
