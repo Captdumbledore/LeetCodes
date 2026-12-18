@@ -42,9 +42,9 @@ Example 2:
 
 ## Solution
 
-- **Language**: Python3
-- **Runtime**: 0 ms
-- **Memory**: 12.2 MB
+- **Language**: Python
+- **Runtime**: 122 ms
+- **Memory**: 20.7 MB
 
 ---
 
