@@ -10,7 +10,7 @@ class Solution(object):
 
         while(i < j):
             if numbers[i] + numbers[j] == target:
-                return [i,j]
+                return [i+1,j+1]
             elif numbers[i] + numbers[j] < target:
                 i += 1
             else:
