@@ -4,14 +4,14 @@ class Solution(object):
         :type s: str
         :rtype: int
         """
-        s = s.upper()
-        j = len(s)
+        i = 0
         cnt = 0
+        s.upper()
         for i in range(len(s)):
             for j in range(i+1,len(s)+1):
-                if(s[i:j] == s[i:j][::-1]):
+                if s[i:j] == s[i:j][::-1]:
                     cnt += 1
 
-        return cnt           
+        return cnt                             
         
                  
