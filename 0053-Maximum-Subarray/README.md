@@ -45,9 +45,9 @@ Example 3:
 
 ## Solution
 
-- **Language**: Python3
-- **Runtime**: 0 ms
-- **Memory**: 12.4 MB
+- **Language**: Python
+- **Runtime**: 108 ms
+- **Memory**: 21.2 MB
 
 ---
 
