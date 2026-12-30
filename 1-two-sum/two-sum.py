@@ -5,8 +5,9 @@ class Solution(object):
         :type target: int
         :rtype: List[int]
         """
+        dict1 = {}
         for i in range(len(nums)):
-            for j in range(i + 1,len(nums)):
-                if nums[i] + nums[j] == target:
-                    return [i,j]
-        
+            diff = target - nums[i]
+            if diff in dict1:
+                return [i,dict1[diff]]
+            dict1[nums[i]] = i
